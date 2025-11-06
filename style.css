@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    font-size: 62.5%;
+    background-color: #ccc;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    padding: 5rem 0;
+}
+.grid-container {
+    width: 90%;
+    height: 70rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 4rem;
+}
+.grid-item {
+    border-radius: 20px;
+    display: grid;
+    padding: 2rem 0;
+    justify-items: center;
+}
+.testemonial-card1 {
+    grid-column: span 2;
+    background-color: rgb(115,63,200);
+}
+
+.testemonial-card2 {
+    background-color: rgb(73,85,107);
+}
+
+.testemonial-card3 {
+    grid-row: span 2;
+    background-color: white;
+}
+
+.testemonial-card4 {
+    background-color: white;
+}
+
+.testemonial-card5 {
+    grid-column: span 2;
+    background-color: rgb(25,31,45);
+}
+
+
+.pp {
+    height: 42px;
+    width: 42px;
+    object-fit: cover;
+}
+.profile {
+    width: 80%;
+    display: grid;
+    grid-template-columns: 50px auto;
+}
+.name {
+    font-size: 2rem;
+}
+.function {
+    font-size: 1.2rem;
+}
+.title {
+    width: 80%;
+    font-size: 2rem;
+    font-weight: 700;
+}
+.testemonial {
+    width: 80%;
+    font-size: 1.6rem;
+}
+.white-text {
+    color: white;
+}
+.gray-text {
+    color: rgb(73,85,107);
+}
+
+
+/* -----------------------------------------Responsive-------------------------------------------*/
+
+@media (max-width:996px) {
+    .grid-container {
+        height: auto;
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .grid-item {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+    .profile {
+        margin-bottom: 1rem;
+    }
+    .title {
+        margin-bottom: 1rem;
+    }
+}
